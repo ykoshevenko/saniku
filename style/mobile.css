@@ -1,0 +1,24 @@
+@media (max-width: 900px) {
+    .title {
+        font-size: 200%;
+    }
+    
+    .grid-ploto {
+        display: grid;
+        grid-template-columns: 20em;
+        grid-template-rows: 20em 20em 20em 20em;
+        gap: 10em;
+    }
+
+    .container {
+        margin-top: 30em;
+    }
+
+    blockquote{
+        margin-top: 37em;
+    }
+}
+
+/* @media(max-width: 844px) {
+
+} */
