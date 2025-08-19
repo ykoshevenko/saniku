@@ -1,24 +1,55 @@
-@media (max-width: 900px) {
+
+
+@media (max-height: 815px), (max-width: 768px) {
     .title {
-        font-size: 200%;
+        margin-bottom: 1em;
+        font-size: clamp(20px, 5vw, 32px);
     }
     
     .grid-ploto {
-        display: grid;
-        grid-template-columns: 20em;
-        grid-template-rows: 20em 20em 20em 20em;
-        gap: 10em;
+        gap: 1em;
+        grid-template-columns: repeat(2, minmax(150px, 1fr));
+        grid-template-rows: repeat(2, minmax(150px, 1fr));
+        max-width: 90vw;
     }
-
+    
     .container {
-        margin-top: 30em;
+        padding: 1em 0;
     }
-
-    blockquote{
-        margin-top: 37em;
+    
+    blockquote {
+        margin-top: 2em;
+        padding: 15px 15px 15px 40px;
+    }
+    
+    blockquote:before {
+        font-size: 40px;
+        left: 10px;
+    }
+    
+    blockquote p {
+        font-size: clamp(14px, 2.5vw, 20px);
     }
 }
 
-/* @media(max-width: 844px) {
-
-} */
+/* Для очень маленьких экранов */
+@media (max-height: 600px) {
+    .grid-ploto {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4, auto);
+        gap: 0.5em;
+    }
+    
+    .title {
+        margin-bottom: 0.5em;
+    }
+    
+    .container {
+        padding: 0.5em 0;
+    }
+    
+    blockquote {
+        margin-top: 1em;
+        padding: 10px 10px 10px 30px;
+    }
+}
